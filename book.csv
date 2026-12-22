@@ -1,0 +1,26 @@
+book_id, book_name, author, category, price, copies
+B101, Python Basics, A. Sharma, Programming, 450, 5
+B102, Java Fundamentals, R. Verma, Programming, 550, 3
+B103, Data Science, N. Gupta, Analytics, 650, 4
+B104, Machine Learning, S. Khan, AI, 700, 2
+B105, Excel Essentials, P. Singh, Analytics, 350, 6
+B106, Python Advanced, R. Mehta, Programming, 600, 4
+B107, Artificial Intelligence, V. Kumar, AI, 800, 3
+B108, Power BI, A. Gupta, Analytics, 500, 5
+B109, Deep Learning, M. Khan, AI, 900, 2
+B110, SQL Fundamentals, S. Verma, Database, 400, 4
+B111, Java Programming, A. Kumar, Programming, 650, 5
+B112, Web Development, R. Singh, Programming, 750, 3
+B113, Data Analysis, P. Mehta, Analytics, 550, 4
+B114, Statistics, N. Sharma, Analytics, 850, 2
+B115, Generative AI, S. Gupta, AI, 950, 3
+B116, Python for AI, V. Verma, AI, 750, 4
+B117, Database, A. Khan, Database, 600, 5
+B118, MySQL Concepts, R. Mehta, Database, 450, 3
+B119, Cloud Computing, P. Kumar, Cloud, 800, 4
+B120, AWS Fundamentals, S. Sharma, Cloud, 700, 5
+B121, DevOps Handbook, A. Singh, DevOps, 900, 2
+B122, Docker and Kubernetes, V. Gupta, DevOps, 850, 3
+B123, Digital Marketing, M. Sharma, Marketing, 500, 6
+B124, Computer Networks, R. Kumar, Networking, 650, 4
+B125, C Programming, N. Verma, Programming, 300, 7
